@@ -1,7 +1,7 @@
 <h1>
   <img src="https://raw.githubusercontent.com/OmegaSoftDLL/OmegaSoftDLL/main/assets/omegasoftdll-crest.svg?v=2" alt="OmegaSoftDLL — Sovereign DeepTech Crest" width="92" height="92" align="left" />
   Ricardo Bueno (<code>@OmegaSoftDLL</code>)<br />
-  <sub>Founder &amp; Principal Systems Architect · <b>Omega DeepTech Systems Inc. (ODSI)</b> · Creator of <b>Lume</b>, <b>LumeLabs</b>, <b>OmegaDesk</b> &amp; <b>Omega LLM</b></sub>
+  <sub>Founder &amp; Principal Systems Architect · <b>Omega DeepTech Systems Inc. (ODSI)</b> · Creator of <b>Lume</b>, <b>LumeLabs</b>, <b>LumeDesk</b> &amp; <b>Omega LLM</b></sub>
 </h1>
 <br clear="left"/>
 
