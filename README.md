@@ -43,7 +43,7 @@
 
 ---
 
-## Flagship Creation: [Lume `v1.1.0` (2026 Edition)](https://github.com/OmegaSoftDLL/Lume)
+## Flagship Creation: [Lume `v1.2.0` (2026 Edition)](https://github.com/OmegaSoftDLL/Lume)
 
 > **EN:** **Lume** is a 100% self-hosted (`stage2 == stage3`), formally verified, zero-C systems, polyglot interoperability, autonomous AI, and post-quantum programming language. Every binary emitted by Lume has its arithmetic contracts (`QF_LIA` / `QF_NIA` / `QF_BV`), memory linearity (Perceus), worst-case hardware cycle bounds (`@bound(cycles)`), constant-time cryptographic side-channel freedom (`@secret`), and foreign-language boundary contracts (`[I0003]`) mathematically proven at compile time — with **zero external C compilers (`gcc`/`clang`), linkers (`ld`), or external SMT solvers (`Z3`)**.
 >
@@ -127,7 +127,7 @@
 
 ---
 
-## Install Lume `v1.1.0` in One Line · Instalacao em 1 Comando
+## Install Lume `v1.2.0` in One Line · Instalacao em 1 Comando
 
 ### Linux, macOS &amp; WSL2
 ```bash
